@@ -15,7 +15,7 @@
 
 ## Installation
 
-Download `RustyVert-Setup.exe` from **Releases** and run it. No administrator rights needed.
+Download `RustyVert-Setup.exe` from **Releases** and run it. The setup asks for German or English; the app uses the same language. No administrator rights needed.
 The file is not signed: if Windows warns you, click **More info → Run anyway**.
 
 ## Screenshots
