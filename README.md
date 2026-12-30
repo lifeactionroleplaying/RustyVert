@@ -20,8 +20,6 @@ The file is not signed: if Windows warns you, click **More info → Run anyway**
 
 ## Screenshots
 
-The screenshots show the German interface.
-
 ![Converter](docs/screenshots/konvertieren.png)
 ![Viewer](docs/screenshots/viewer.png)
 ![Settings](docs/screenshots/einstellungen.png)
