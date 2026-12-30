@@ -1,0 +1,16 @@
+[package]
+name = "rustyvert-shell-ext"
+version.workspace = true
+edition.workspace = true
+
+[lib]
+name = "rustyvert_shell"
+crate-type = ["cdylib"]
+
+[dependencies]
+rustyvert-core.workspace = true
+windows-core.workspace = true
+
+[dependencies.windows]
+workspace = true
+features = ["Win32_Foundation", "Win32_System_Com", "Win32_System_LibraryLoader", "Win32_UI_Shell"]

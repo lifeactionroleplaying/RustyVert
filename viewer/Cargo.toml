@@ -1,0 +1,17 @@
+[package]
+name = "rustyvert-viewer"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+rustyvert-core.workspace = true
+image.workspace = true
+eframe.workspace = true
+kamadak-exif = "0.6"
+resvg = "0.45"
+raw-window-handle = "0.6"
+rodio = { version = "0.20", default-features = false }
+
+[dependencies.windows]
+workspace = true
+features = ["Win32_Foundation", "Win32_Graphics_Dwm", "Win32_UI_Shell"]

@@ -1,0 +1,30 @@
+[workspace]
+resolver = "2"
+members = ["core", "viewer", "bgremove", "cli", "app", "shell-ext", "installer"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+
+[workspace.dependencies]
+rustyvert-core = { path = "core" }
+rustyvert-viewer = { path = "viewer" }
+rustyvert-cli = { path = "cli" }
+rustyvert-bgremove = { path = "bgremove" }
+anyhow = "1"
+thiserror = "2"
+tracing = "0.1"
+image = "0.25.8"
+eframe = "0.31"
+serde = { version = "1", features = ["derive"] }
+windows = "0.61"
+windows-core = "0.61"
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
+
+# Ohne Optimierung sind die Bild-Codecs im Debug-Build unbenutzbar langsam.
+[profile.dev.package."*"]
+opt-level = 2

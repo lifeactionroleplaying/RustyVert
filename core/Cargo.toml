@@ -1,0 +1,21 @@
+[package]
+name = "rustyvert-core"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+image.workspace = true
+thiserror.workspace = true
+serde.workspace = true
+tracing.workspace = true
+toml = "0.8"
+image_dds = { version = "0.7", features = ["ddsfile", "image", "encode"] }
+ddsfile = "0.5"
+resvg = "0.45"
+webp = "0.3"
+img-parts = "0.3"
+jxl-oxide = { version = "0.12", features = ["image"] }
+
+[dependencies.windows]
+workspace = true
+features = ["Win32_Foundation", "Win32_Graphics_Imaging", "Win32_Graphics_Dxgi_Common", "Win32_System_Com"]

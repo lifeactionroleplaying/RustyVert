@@ -1,0 +1,18 @@
+[package]
+name = "rustyvert"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+rustyvert-core.workspace = true
+rustyvert-viewer.workspace = true
+rustyvert-cli.workspace = true
+rustyvert-bgremove.workspace = true
+eframe.workspace = true
+image.workspace = true
+rfd = "0.15"
+rayon = "1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+[build-dependencies]
+embed-resource = "3"
