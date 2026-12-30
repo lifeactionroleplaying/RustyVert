@@ -4,11 +4,16 @@ version.workspace = true
 edition.workspace = true
 
 [dependencies]
+rustyvert-core.workspace = true
+rustyvert-viewer.workspace = true
+eframe.workspace = true
+image.workspace = true
+rfd = "0.15"
 winreg = "0.55"
 
 [dependencies.windows]
 workspace = true
-features = ["Win32_System_Com", "Win32_UI_Controls", "Win32_UI_Shell", "Win32_UI_WindowsAndMessaging"]
+features = ["Win32_System_Com", "Win32_UI_Shell", "Win32_UI_WindowsAndMessaging"]
 
 [build-dependencies]
 embed-resource = "3"

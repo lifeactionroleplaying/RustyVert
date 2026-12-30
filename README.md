@@ -15,7 +15,7 @@
 
 ## Installation
 
-Download `RustyVert-Setup.exe` from **Releases** and run it. The setup asks for German or English; the app uses the same language. No administrator rights needed.
+Download `RustyVert-Setup.exe` from **Releases** and run it. In the setup you choose German or English, the destination folder, and whether you want a desktop icon, a Start menu entry and the right-click menu. Uninstall it under Windows Settings → Apps. No administrator rights needed.
 The file is not signed: if Windows warns you, click **More info → Run anyway**.
 
 ## Screenshots

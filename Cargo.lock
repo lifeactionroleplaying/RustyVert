@@ -4156,7 +4156,12 @@ dependencies = [
 name = "rustyvert-setup"
 version = "0.1.0"
 dependencies = [
+ "eframe",
  "embed-resource",
+ "image",
+ "rfd",
+ "rustyvert-core",
+ "rustyvert-viewer",
  "windows 0.61.3",
  "winreg 0.55.0",
 ]
